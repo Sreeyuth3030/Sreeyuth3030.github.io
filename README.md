@@ -11,4 +11,4 @@ Trained on 24,000+ days of data using a Random Forest Classifier. My model achhi
 Built with Python, yfinance, pandas, and scikit-learn.
 
 [Pong in Java](https://github.com/Sreeyuth3030/Sreeyuth3030.github.io/tree/main/pong-java)
-A classic Pong game in Java with a CPU opponent (easy, medium or hard) or 2-player mode. Built with what I learned in AP Computer Science A: classes and objects, if statements, loops and Math.random.
+A Pong game using Java with an opponent difficulty being (easy, medium or hard) or 2-player mode. Built with what I learned in AP Computer Science A: classes and objects, if statements, loops and Math.random.
