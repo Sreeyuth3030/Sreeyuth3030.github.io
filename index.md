@@ -33,7 +33,7 @@ Built with Python, yfinance, pandas, and scikit-learn.
 
 #### [ Pong in Java](https://github.com/Sreeyuth3030/Sreeyuth3030.github.io/tree/main/pong-java)
 
-A classic Pong game in Java. You can play against a CPU (easy, medium or hard) or a friend on the same keyboard. I wrote the game logic using what I learned in AP Computer Science A: classes and objects, if statements, while and for loops, and Math.random. The ball speeds up on every hit, where it hits your paddle changes its angle, and the game shows stats like your longest rally when you finish.
+A Pong game using Java. You can play against a CPU with a difficulty of (easy, medium or hard) or a 2-player mode on the same keyboard. I made the game using what I learned in AP Computer Science A: classes and objects, if statements, while and for loops, and Math.random. The ball speeds up on every hit, and when it hits your paddle it changes its angle. The game also shows stats when you finish.
 
 ![Pong Gameplay](assets/pong-gameplay.png)
 
