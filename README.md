@@ -9,3 +9,6 @@ Built for my AP Computer Science Principles exam, this app lets you look up any 
 A machine learning model that predicts whether the S&P 500 will go up or down the next trading day. It's
 Trained on 24,000+ days of data using a Random Forest Classifier. My model achhieved a 55% precision. It's
 Built with Python, yfinance, pandas, and scikit-learn.
+
+[Pong in Java](https://github.com/Sreeyuth3030/Sreeyuth3030.github.io/tree/main/pong-java)
+A classic Pong game in Java with a CPU opponent (easy, medium or hard) or 2-player mode. Built with what I learned in AP Computer Science A: classes and objects, if statements, loops and Math.random.

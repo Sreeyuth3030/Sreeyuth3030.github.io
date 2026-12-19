@@ -29,6 +29,14 @@ Built with Python, yfinance, pandas, and scikit-learn.
 ![S&P 500 Historical Data](assets/first-stock-graph.png)
 ![Model Graphh Prediction](assets/second-stock-graph.png)
 
+---
+
+#### [ Pong in Java](https://github.com/Sreeyuth3030/Sreeyuth3030.github.io/tree/main/pong-java)
+
+A classic Pong game in Java. You can play against a CPU (easy, medium or hard) or a friend on the same keyboard. I wrote the game logic using what I learned in AP Computer Science A: classes and objects, if statements, while and for loops, and Math.random. The ball speeds up on every hit, where it hits your paddle changes its angle, and the game shows stats like your longest rally when you finish.
+
+![Pong Gameplay](assets/pong-gameplay.png)
+
 <!-- 
 To add a project, use this format:
 
@@ -44,6 +52,7 @@ A short description of what the project does and what technologies you used.
 
 - Python
 - JavaScript
+- Java
 - Git & GitHub
 - Exploring: Machine Learning, AI
 
